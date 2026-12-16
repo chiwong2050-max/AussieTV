@@ -408,7 +408,7 @@ function atv_shell_open($title,$on=''){
 }
 function atv_shell_close($js=''){
   $u=is_user_logged_in()?'<a href="/account/">Your account</a>':'<a href="/account/">Sign in / sync</a>';
-  return '</main><div class="wave"></div><footer><p><a href="/about/">About</a> · <a href="/credits/">Credits &amp; legal</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/alerts/">Alerts</a> · '.$u.'</p><p>Aussie TV links only to official, free and legal sources. We don\'t host or embed video. Names and logos belong to their owners.</p><p>Made in Australia 🦘</p></footer>'.$js.'</body></html>';
+  return '</main><div class="wave"></div><footer><p><a href="/about/">About</a> · <a href="/credits/">Credits &amp; legal</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a> · <a href="/alerts/">Alerts</a> · '.$u.'</p><p>Aussie TV links only to official, free and legal sources. We don\'t host or embed video. Names and logos belong to their owners.</p><p>Made in Australia 🦘</p></footer>'.$js.'</body></html>';
 }
 
 add_action('template_redirect',function(){
