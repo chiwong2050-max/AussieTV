@@ -1,0 +1,14 @@
+<?php
+/* Plugin Name: Aussie TV Coming Soon (private until launch). Delete this file to launch. */
+if (!defined('ABSPATH')) exit;
+add_filter('pre_option_blog_public', function(){ return '0'; });
+add_action('send_headers', function(){ header('X-Robots-Tag: noindex, nofollow', true); });
+add_filter('robots_txt', function(){ return "User-agent: *\nDisallow: /\n"; }, 99);
+add_action('template_redirect', function(){
+  if (strpos($_SERVER['REQUEST_URI'] ?? '', '/.well-known/') === 0) return;
+  if (is_user_logged_in()) return;
+  status_header(503); header('Retry-After: 86400'); nocache_headers();
+  header('X-Robots-Tag: noindex, nofollow', true);
+  echo '<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Aussie TV – coming soon</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#b5651d;color:#fff;text-align:center;padding:1rem}h1{font-size:2.2rem;margin:.2em}p{color:#fde68a}</style></head><body><div><div style="font-size:4rem">📺</div><h1>Aussie TV</h1><p>Free, legal TV &amp; news on the go. Coming soon 🦘</p></div></body></html>';
+  exit;
+}, 0);
