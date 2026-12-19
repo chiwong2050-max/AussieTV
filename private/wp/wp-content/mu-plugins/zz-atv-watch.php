@@ -47,8 +47,8 @@ table.lcn{width:100%;border-collapse:collapse;background:#fff;border-radius:14px
 .rem{background:#fff;border-radius:16px;padding:14px;margin:14px 0;border:1.5px dashed var(--wattle)}.rem .row{display:flex;gap:8px;flex-wrap:wrap}.rem input,.rem select{font:inherit;padding:10px;border-radius:10px;border:1.5px solid var(--sand2);flex:1;min-width:130px}
 .chgrid{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:620px){.chgrid{grid-template-columns:1fr 1fr}}.crumbs{font-size:.85rem;margin:14px 2px 0}.page h1{font-size:1.4rem;margin-top:4px}'; }
 function atvw_open($title,$desc,$canon,$ld,$on=''){
-  ob_start(); echo atv_shell_open($title,$on); $h=ob_get_clean();
-  $head='<link rel="canonical" href="'.esc_url($canon).'"><meta property="og:title" content="'.esc_attr($title).'"><meta property="og:description" content="'.esc_attr($desc).'"><meta property="og:url" content="'.esc_url($canon).'"><meta property="og:type" content="website"><meta property="og:site_name" content="Aussie TV"><style>'.atvw_css().'</style>';
+  ob_start(); echo atv_shell_open($title,$on,$canon); $h=ob_get_clean();
+  $head='<meta property="og:title" content="'.esc_attr($title).'"><meta property="og:description" content="'.esc_attr($desc).'"><meta property="og:type" content="website"><style>'.atvw_css().'</style>';
   foreach((array)$ld as $j) $head.='<script type="application/ld+json">'.wp_json_encode($j,JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE).'</script>';
   $h=preg_replace('#<meta name="description" content="[^"]*">#','<meta name="description" content="'.esc_attr($desc).'">',$h,1);
   return str_replace('</head>',$head.'</head>',$h);
