@@ -82,7 +82,7 @@ add_action('template_redirect',function(){
     $all=[]; foreach(function_exists('atv_channels')?atv_channels():[] as $r) $all[]=['id'=>$r['slug'],'n'=>$r['name'],'b'=>$r['broadcaster'],'u'=>$r['live_url'],'s'=>$r['section']];
     foreach($C as $k=>$c) $all[]=['id'=>'fta-'.$k,'n'=>$c[1],'b'=>$N[$c[0]]['n'].' · free-to-air','u'=>$c[2],'s'=>'tv','w'=>'/watch/'.$k.'/'];
     header('X-Robots-Tag: noindex, follow');
-    echo str_replace('<head>','<head><meta name="robots" content="noindex,follow">',atvw_open('My favourites · Aussie TV','Your saved channels and stations on Aussie TV, stored only on this device.',home_url('/favourites/'),[],'fav'));
+    echo str_replace('<head>','<head><meta name="robots" content="noindex,follow">',atvw_open('My favourites · Aussie TV','Your saved channels and stations on Aussie TV, stored only on this device.',home_url('/favourites/'),[atvw_crumbs(['Home'=>'/','My favourites'=>'/favourites/'])],'fav'));
     echo '<article class="page"><h1>★ My favourites</h1><p class="atv-small">Saved on this device only. No account needed.</p><div class="ww" id="favlist"></div></article><script>window.ATVF='.wp_json_encode($all).';</script>'.atv_shell_close(atvw_js()); exit;
   }
   if($parts[0]==='watch' && count($parts)===1){

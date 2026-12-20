@@ -413,12 +413,20 @@ function atv_shell_close($js=''){
   return '</main><div class="wave"></div><footer><p><a href="/about/">About</a> · <a href="/credits/">Credits &amp; legal</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a> · <a href="/alerts/">Alerts</a> · '.$u.'</p><p>Aussie TV links only to official, free and legal sources. We don\'t host or embed video. Names and logos belong to their owners.</p><p>Made in Australia 🦘</p></footer>'.$js.'</body></html>';
 }
 
+function atv_breadcrumb_ld($items){
+  $l=[]; $i=1; foreach($items as $n=>$u) $l[]=['@type'=>'ListItem','position'=>$i++,'name'=>$n,'item'=>home_url($u)];
+  return ['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>$l];
+}
+
 add_action('template_redirect',function(){
   $pages=['about','privacy','contact','credits','account','alerts'];
   if(is_page($pages)){
     $p=get_queried_object(); $slug=$p->post_name; status_header(200); nocache_headers();
-    $body=atv_page_body($slug);
-    echo atv_shell_open(get_the_title($p).' · Aussie TV',$slug).'<article class="page"><h1>'.esc_html(get_the_title($p)).'</h1>'.$body.'</article>'.atv_shell_close(atv_common_js(false)); exit;
+    $body=atv_page_body($slug); $title=get_the_title($p); $canon=home_url('/'.$slug.'/');
+    $h=atv_shell_open($title.' · Aussie TV',$slug,$canon);
+    $ld=atv_breadcrumb_ld(['Home'=>'/',$title=>'/'.$slug.'/']);
+    $h=str_replace('</head>','<script type="application/ld+json">'.wp_json_encode($ld,JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE).'</script></head>',$h);
+    echo $h.'<article class="page"><h1>'.esc_html($title).'</h1>'.$body.'</article>'.atv_shell_close(atv_common_js(false)); exit;
   }
   if(!is_front_page()&&!is_home()) return;
   if(!empty($_GET['p'])||!empty($_GET['page_id'])) return;
