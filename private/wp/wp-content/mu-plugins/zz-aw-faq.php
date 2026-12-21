@@ -10,6 +10,8 @@ function aw_faq_html(){ $d=aw_faq_data(); $h='<div class="aw-faq">';
   return $h.'</div>'; }
 function aw_faq_ld(){ $d=aw_faq_data(); $e=[]; foreach($d['qa'] as $q) $e[]=['@type'=>'Question','name'=>$q[0],'acceptedAnswer'=>['@type'=>'Answer','text'=>$q[1]]];
   return '<script type="application/ld+json">'.wp_json_encode(['@context'=>'https://schema.org','@type'=>'FAQPage','url'=>home_url('/'.aw_faq_path().'/'),'mainEntity'=>$e],JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE).'</script>'; }
+function aw_faq_crumbs(){ $u=home_url('/'.aw_faq_path().'/');
+  return '<script type="application/ld+json">'.wp_json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>home_url('/')],['@type'=>'ListItem','position'=>2,'name'=>'FAQ','item'=>$u]]],JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE).'</script>'; }
 add_filter('the_content',function($c){ return (in_the_loop() && aw_faq_is()) ? aw_faq_html() : $c; },99);
 add_action('wp_head',function(){ if(aw_faq_is()) echo aw_faq_ld()."\n"; },5);
 add_action('template_redirect',function(){
@@ -25,6 +27,7 @@ add_action('template_redirect',function(){
       else $html=preg_replace('#</title>#','</title>'."\n".'<meta name="description" content="'.$ds.'" />',$html,1);
       foreach(['og:description','twitter:description'] as $k) $html=preg_replace('#(<meta[^>]+(?:property|name)="'.$k.'"[^>]+content=")[^"]*#','${1}'.$ds,$html,1);
       if(strpos($html,'"FAQPage"')===false) $html=preg_replace('#</head>#',aw_faq_ld().'</head>',$html,1);
+      if(strpos($html,'"BreadcrumbList"')===false) $html=preg_replace('#</head>#',aw_faq_crumbs().'</head>',$html,1);
     }
     $u=home_url('/'.aw_faq_path().'/'); $fp=strripos($html,'<footer'); $tail=(int)(strlen($html)/2); if($fp!==false&&$fp<$tail) $tail=$fp;
     if(!preg_match('#<a\s[^>]*href="(?:'.preg_quote($u,'#').'|/'.preg_quote(aw_faq_path(),'#').'/)"#',$html) && preg_match_all('#<a\s[^>]*href="[^"]*privacy[^"]*"[^>]*>.*?</a>#is',$html,$m,PREG_OFFSET_CAPTURE)){
