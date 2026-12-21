@@ -314,3 +314,24 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 try{new MutationObserver(init).observe(document.body,{childList:true,subtree:true})}catch(e){}
 })();
 /*atvf-20261216-end*/
+/*atvx-meta-20261221-start*/
+/* Keep meta descriptions within search-result length (110-160 chars) on generated pages. */
+(function(){
+ var MAX=160,MIN=110;
+ function clamp(s){
+  s=String(s||"").replace(/\s+/g," ").trim();
+  if(s.length<=MAX)return s;
+  var cut=s.slice(0,MAX),dot=cut.lastIndexOf(". ");
+  if(dot>=MIN)return cut.slice(0,dot+1);
+  var sp=cut.lastIndexOf(" ");
+  if(sp>=MIN)cut=cut.slice(0,sp);
+  return cut.replace(/[\s,.;:!?\-]+$/,"")+"…";
+ }
+ function run(){
+  ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]'].forEach(function(sel){
+   var m=document.querySelector(sel);if(!m)return;var o=m.getAttribute("content"),v=clamp(o);if(v!==o)m.setAttribute("content",v);
+  });
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
+})();
+/*atvx-meta-20261221-end*/
