@@ -369,6 +369,8 @@ h2.cat{font-size:1.1rem;margin:20px 2px 10px;display:flex;align-items:center;gap
 .tile .n{font-weight:700;font-size:.98rem;line-height:1.2}.tile .m{font-size:.78rem;color:var(--muted)}
 .tags{display:flex;flex-wrap:wrap;gap:4px}.tag{font-size:.68rem;padding:2px 7px;border-radius:999px;background:var(--sand2);color:var(--ochre-d)}.tag.sf{background:#e7eef3;color:#264a5e}.tag.si{background:#fff1c2;color:#7a5a00}
 .fav{position:absolute;top:8px;right:8px;border:0;background:none;font-size:1.35rem;padding:6px;line-height:1;color:#d9c49b}.fav[aria-pressed=true]{color:#e8a200}
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:fixed;left:8px;top:8px;width:auto;height:auto;padding:10px 16px;background:#fff;color:#2a1a0e;border:2px solid var(--ochre);border-radius:10px;font:600 1rem/1.2 system-ui,sans-serif;text-decoration:none;z-index:100000}
 .watch{margin-top:auto;font-size:.82rem;font-weight:700;color:var(--sea)}
 .empty{padding:24px;text-align:center;color:var(--muted)}
 .note{background:#fff;border-left:5px solid var(--wattle);border-radius:12px;padding:12px 14px;margin:18px 0;font-size:.88rem;color:var(--muted)}
@@ -405,9 +407,9 @@ function atv_shell_open($title,$on='',$canon='',$desc=''){
 <meta name="description" content="'.esc_attr($desc).'">
 <link rel="canonical" href="'.$canon.'"><meta property="og:url" content="'.$canon.'"><meta property="og:site_name" content="Aussie TV">
 <meta name="theme-color" content="#b5651d"><link rel="manifest" href="/?atv_manifest=1"><link rel="icon" href="/?atv_icon=1"><link rel="apple-touch-icon" href="/?atv_icon=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Aussie TV">
-<style>'.atv_css().atv_css2().'</style></head><body><header class="top"><div class="sun"></div><div class="wrap"><div class="brand">'.atv_icon_svg().'<div><h1>Aussie TV</h1><small>Free &amp; legal TV, radio and movies — on the go</small></div></div><nav class="nav">';
+<style>'.atv_css().atv_css2().'</style></head><body><a class="skip-link" href="#main">Skip to content</a><header class="top"><div class="sun"></div><div class="wrap"><div class="brand">'.atv_icon_svg().'<div><h1>Aussie TV</h1><small>Free &amp; legal TV, radio and movies — on the go</small></div></div><nav class="nav">';
   foreach($nav as $u=>$x) $h.='<a href="'.$u.'" data-sec="'.$x[1].'"'.($on===$x[1]?' class="on"':'').'>'.$x[0].'</a>';
-  return $h.'</nav></div></header><main class="wrap">';
+  return $h.'</nav></div></header><main id="main" class="wrap">';
 }
 function atv_shell_close($js=''){
   $u=is_user_logged_in()?'<a href="/account/">Your account</a>':'<a href="/account/">Sign in / sync</a>';

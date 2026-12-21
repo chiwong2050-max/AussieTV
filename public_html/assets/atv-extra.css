@@ -89,3 +89,6 @@
  body.atvf-live .atvf-chips a{padding:5px 9px;font-size:.85rem}
 }
 /*atvf-20261216-end*/
+/* skip-to-content link: hidden until it has keyboard focus */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:fixed;left:8px;top:8px;width:auto;height:auto;padding:10px 16px;background:#fff;color:#1e293b;border:2px solid #b5651d;border-radius:10px;font:600 1rem/1.2 system-ui,sans-serif;text-decoration:none;z-index:100000}
