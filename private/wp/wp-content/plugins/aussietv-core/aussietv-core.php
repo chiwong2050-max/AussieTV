@@ -277,7 +277,7 @@ function atv_page_body($p){
 <h2>Children</h2><p>Aussie TV is a general-audience directory. We don't knowingly collect personal information from children under 13.</p>
 <h2>Your rights</h2><p>Under the Australian Privacy Principles you can ask to access, correct or delete information we hold about you. Use the <a href='/contact/'>contact page</a>.</p>";
   case 'contact':
-    return atv_contact_form()."<p>We read every message. For broken links, include the channel name. We can't help with problems inside broadcasters' own apps — please contact them directly.</p>";
+    return atv_contact_form()."<p>We read every message. For broken links, include the channel name. We can't help with problems inside broadcasters' own apps — please contact them directly.</p><h2>What to contact us about</h2><ul><li><strong>Broken or wrong link:</strong> a channel, stream or film that no longer plays, or opens somewhere it shouldn't. Include the channel name and the page address if you can.</li><li><strong>Suggest a channel:</strong> a free, official TV or radio service you think belongs in the guide. Send its name and official website.</li><li><strong>Rights or removal request:</strong> if you own a listed service or its rights, tell us which listing and what you would like changed or removed.</li></ul>";
   case 'credits':
     return "<p>Aussie TV is a link directory. We don't host, re-stream or embed any video or audio. Every listing opens the official website, app or channel of the organisation that owns or lawfully distributes it. Channel names and logos are trademarks of their owners, used only to identify them.</p>
 <h2>Sources</h2><ul><li>TV and radio links were collected from broadcasters' own websites and their verified YouTube channels, then checked one by one.</li><li>Radio discovery used the community <a href='https://www.radio-browser.info/' rel='nofollow noopener'>Radio Browser</a> database (public domain/ODbL data). Only stations whose player page is on the station's own website are listed.</li><li>Public-domain films link to the <a href='https://archive.org/' rel='nofollow noopener'>Internet Archive</a>. Each listing credits the collection and the original year; films are pre-1929 and in the public domain in the United States. Availability in other countries may differ.</li><li>Free ad-supported services (Tubi, Plex, Pluto TV and others) are listed because they operate officially in Australia; their catalogues change, and some titles may be region-locked.</li></ul>
@@ -397,11 +397,12 @@ function atv_css2(){ return <<<CSS
 .page h2{font-size:1.1rem;margin-top:22px}
 CSS; }
 
-function atv_shell_open($title,$on='',$canon=''){
+function atv_shell_open($title,$on='',$canon='',$desc=''){
+  $desc=$desc?:'Aussie TV: an Australian-made directory of official, free and legal live TV, radio and free movies from around the world. Link-out only, nothing autoplays.';
   $nav=['/'=>['TV','tv'],'/?s=radio'=>['Radio','radio'],'/?s=movies'=>['Free movies','movies'],'/watch/'=>['Where to watch','watch'],'/channels/'=>['Channel numbers','channels'],'/favourites/'=>['★ Favourites','fav'],'/faq/'=>['FAQ','faq'],'/about/'=>['About','about']];
   if(!$canon){ $path=wp_parse_url($_SERVER['REQUEST_URI']??'/',PHP_URL_PATH); $canon=home_url($path?:'/'); } $canon=esc_url($canon);
   $h='<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>'.esc_html($title).'</title>
-<meta name="description" content="Aussie TV: an Australian-made directory of official, free and legal live TV, radio and free movies from around the world. Link-out only, nothing autoplays.">
+<meta name="description" content="'.esc_attr($desc).'">
 <link rel="canonical" href="'.$canon.'"><meta property="og:url" content="'.$canon.'"><meta property="og:site_name" content="Aussie TV">
 <meta name="theme-color" content="#b5651d"><link rel="manifest" href="/?atv_manifest=1"><link rel="icon" href="/?atv_icon=1"><link rel="apple-touch-icon" href="/?atv_icon=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Aussie TV">
 <style>'.atv_css().atv_css2().'</style></head><body><header class="top"><div class="sun"></div><div class="wrap"><div class="brand">'.atv_icon_svg().'<div><h1>Aussie TV</h1><small>Free &amp; legal TV, radio and movies — on the go</small></div></div><nav class="nav">';
@@ -410,7 +411,7 @@ function atv_shell_open($title,$on='',$canon=''){
 }
 function atv_shell_close($js=''){
   $u=is_user_logged_in()?'<a href="/account/">Your account</a>':'<a href="/account/">Sign in / sync</a>';
-  return '</main><div class="wave"></div><footer><p><a href="/about/">About</a> · <a href="/credits/">Credits &amp; legal</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a> · <a href="/alerts/">Alerts</a> · '.$u.'</p><p>Aussie TV links only to official, free and legal sources. We don\'t host or embed video. Names and logos belong to their owners.</p><p>Made in Australia 🦘</p></footer>'.$js.'</body></html>';
+  return '</main><div class="wave"></div><footer><p><a href="/about/">About</a> · <a href="/credits/">Credits &amp; legal</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a> · <a href="/alerts/">Alerts</a> · <a href="/cards/">Free Cards</a> · '.$u.'</p><p>Aussie TV links only to official, free and legal sources. We don\'t host or embed video. Names and logos belong to their owners.</p><p>Made in Australia 🦘</p></footer>'.$js.'</body></html>';
 }
 
 function atv_breadcrumb_ld($items){
@@ -423,7 +424,8 @@ add_action('template_redirect',function(){
   if(is_page($pages)){
     $p=get_queried_object(); $slug=$p->post_name; status_header(200); nocache_headers();
     $body=atv_page_body($slug); $title=get_the_title($p); $canon=home_url('/'.$slug.'/');
-    $h=atv_shell_open($title.' · Aussie TV',$slug,$canon);
+    $descs=['contact'=>'Contact Aussie TV to report a broken or wrong link, suggest a channel, or send a rights or removal request. We read every message.'];
+    $h=atv_shell_open($title.' · Aussie TV',$slug,$canon,$descs[$slug]??'');
     $ld=atv_breadcrumb_ld(['Home'=>'/',$title=>'/'.$slug.'/']);
     $h=str_replace('</head>','<script type="application/ld+json">'.wp_json_encode($ld,JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE).'</script></head>',$h);
     echo $h.'<article class="page"><h1>'.esc_html($title).'</h1>'.$body.'</article>'.atv_shell_close(atv_common_js(false)); exit;
