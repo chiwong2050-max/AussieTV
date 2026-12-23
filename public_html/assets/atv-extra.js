@@ -335,3 +335,9 @@ try{new MutationObserver(init).observe(document.body,{childList:true,subtree:tru
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
 })();
 /*atvx-meta-20261221-end*/
+/*atvv-20261223-start*/
+/* Australian documentary & travel videos: the generated /plays-here/ and /free-movies/ pages
+   are not in git, so load the lite video hub from here (it is also linked directly on the homepage).
+   atv-videos.js checks the path itself and only runs on /, /plays-here/ and /free-movies/. */
+(function(){try{var p=location.pathname;if(p!=="/"&&p!=="/plays-here/"&&p!=="/free-movies/")return;if(document.querySelector('script[src^="/assets/atv-videos.js"]'))return;var s=document.createElement("script");s.src="/assets/atv-videos.js?v=20261223a";s.defer=true;document.head.appendChild(s)}catch(e){}})();
+/*atvv-20261223-end*/

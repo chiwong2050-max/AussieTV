@@ -92,3 +92,48 @@
 /* skip-to-content link: hidden until it has keyboard focus */
 .skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 .skip-link:focus{position:fixed;left:8px;top:8px;width:auto;height:auto;padding:10px 16px;background:#fff;color:#1e293b;border:2px solid #b5651d;border-radius:10px;font:600 1rem/1.2 system-ui,sans-serif;text-decoration:none;z-index:100000}
+/*atvv-20261223-start*/
+/* Australian documentary & travel video hub: lite YouTube cards, topic chips and guide pages */
+.atvv-hub{margin:28px 0 8px}
+.atvv-hub h2{font-size:1.1rem;margin:0 0 6px}
+.atvv-sub{color:#6b5a4c;font-size:.9rem;margin:0 0 12px}
+.atvv-search{width:100%;box-sizing:border-box;font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid var(--ln);background:#fff;margin:0 0 14px;min-height:44px}
+.atvv-search:focus{outline:none;border-color:var(--o)}
+.atvv-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:560px){.atvv-grid{grid-template-columns:1fr 1fr}}
+.atvv-card{background:#fff;border:1.5px solid var(--ln);border-radius:14px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.atvv-media{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;cursor:pointer}
+.atvv-media img{width:100%;height:100%;object-fit:cover;display:block}
+.atvv-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.atvv-play{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;border:0;background:#b5651de6;color:#fff;font-size:22px;line-height:1;padding-left:4px;cursor:pointer;box-shadow:0 4px 14px #0006}
+.atvv-play:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.atvv-body{padding:10px 12px 12px}
+.atvv-body h3{font-size:.98rem;line-height:1.35;margin:0 0 4px;overflow-wrap:anywhere}
+.atvv-meta{color:#7a6a5a;font-size:.82rem;margin:0 0 8px}
+.atvv-watch{color:var(--od);font-weight:700;font-size:.85rem;text-decoration:none}
+.atvv-watch:hover{text-decoration:underline}
+.atvv-none{color:#6b5a4c;font-size:.9rem}
+.atvv-chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.atvv-chips::-webkit-scrollbar{display:none}
+.atvv-chip{flex:0 0 auto;border:1.5px solid var(--ln);background:#fff;border-radius:99px;padding:8px 14px;font:600 .85rem inherit;color:var(--ink);cursor:pointer;min-height:40px}
+.atvv-chip[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#fff}
+.atvv-group{margin:18px 0 0}
+.atvv-group h3{font-size:1rem;margin:0 0 8px}
+.atvv-group h3 a{color:inherit;text-decoration:none}
+.atvv-group h3 a:hover{text-decoration:underline}
+.atvv-more{font-size:.85rem;margin:8px 0 0}
+.atvv-guide{line-height:1.65}
+.atvv-guide h2{font-size:1.05rem;margin:18px 0 8px}
+.atvv-guide ul{padding-left:22px}
+.atvv-guide li{margin:6px 0}
+.atvv-links{margin-top:26px}
+.atvv-links a{color:var(--od)}
+.atvv-topics{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.atvv-topics a{background:#fdf0d8;border-radius:20px;padding:5px 10px;font-size:.82rem;font-weight:600;text-decoration:none;color:var(--ink)}
+.atvv-topics a[aria-current=page]{background:var(--o);color:#fff}
+.atvv-hubgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.atvv-topic{display:block;background:#fff;border:1.5px solid var(--ln);border-radius:14px;padding:14px;text-decoration:none;color:inherit}
+.atvv-topic b{color:var(--od);display:block;margin-bottom:4px}
+.atvv-topic small{color:#6b5a4c;font-size:.82rem;line-height:1.5}
+.atvv-topic:hover{border-color:var(--o)}
+/*atvv-20261223-end*/

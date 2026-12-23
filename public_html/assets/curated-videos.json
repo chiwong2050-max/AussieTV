@@ -1,0 +1,442 @@
+{
+ "app": "aussietv",
+ "generated_at": "2026-12-23T12:53:08+11:00",
+ "note": "Curated by OVH2 video-curator. Every video verified embeddable + public + topic-matched. Use lite click-to-play youtube-nocookie embeds.",
+ "sections": {
+  "australia-travel": {
+   "label": "Australian travel guides",
+   "path": "/?cat=australia-travel",
+   "videos": [
+    {
+     "id": "vW1ei0CyACk",
+     "title": "Wonders of Australia | The Most Amazing Places in Australia | Travel Video 4K",
+     "channel": "Top Travel",
+     "duration_s": 1982,
+     "watch_url": "https://www.youtube.com/watch?v=vW1ei0CyACk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/vW1ei0CyACk",
+     "thumb": "https://i.ytimg.com/vi/vW1ei0CyACk/hqdefault.jpg"
+    },
+    {
+     "id": "M-914uAcwy8",
+     "title": "Wonders of Australia | The Most Amazing Places in Australia | Travel Documentary 4K",
+     "channel": "Pathfinders Travel",
+     "duration_s": 2827,
+     "watch_url": "https://www.youtube.com/watch?v=M-914uAcwy8",
+     "embed_url": "https://www.youtube-nocookie.com/embed/M-914uAcwy8",
+     "thumb": "https://i.ytimg.com/vi/M-914uAcwy8/hqdefault.jpg"
+    },
+    {
+     "id": "93utcTSKRy4",
+     "title": "Wonders of Australia | Most Amazing Places in Australia | 4K Travel Guide",
+     "channel": "Epic Explorations TV",
+     "duration_s": 3194,
+     "watch_url": "https://www.youtube.com/watch?v=93utcTSKRy4",
+     "embed_url": "https://www.youtube-nocookie.com/embed/93utcTSKRy4",
+     "thumb": "https://i.ytimg.com/vi/93utcTSKRy4/hqdefault.jpg"
+    },
+    {
+     "id": "YUdSeTYe92o",
+     "title": "Sydney: Inside Australia's Suburbs | The Greatest Cities in the World | TRACKS",
+     "channel": "TRACKS - Travel Documentaries",
+     "duration_s": 2726,
+     "watch_url": "https://www.youtube.com/watch?v=YUdSeTYe92o",
+     "embed_url": "https://www.youtube-nocookie.com/embed/YUdSeTYe92o",
+     "thumb": "https://i.ytimg.com/vi/YUdSeTYe92o/hqdefault.jpg"
+    },
+    {
+     "id": "pf7rUsAWXW0",
+     "title": "WONDERS OF AUSTRALIA | Most Amazing Places & Fun Facts | 4K Travel Guide",
+     "channel": "Epic Explorations TV",
+     "duration_s": 2982,
+     "watch_url": "https://www.youtube.com/watch?v=pf7rUsAWXW0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/pf7rUsAWXW0",
+     "thumb": "https://i.ytimg.com/vi/pf7rUsAWXW0/hqdefault.jpg"
+    },
+    {
+     "id": "BoepB8IDu6Y",
+     "title": "Wonders of Australia | The Most Amazing Places in Australia | Travel Video 4K",
+     "channel": "Trip Insight",
+     "duration_s": 4218,
+     "watch_url": "https://www.youtube.com/watch?v=BoepB8IDu6Y",
+     "embed_url": "https://www.youtube-nocookie.com/embed/BoepB8IDu6Y",
+     "thumb": "https://i.ytimg.com/vi/BoepB8IDu6Y/hqdefault.jpg"
+    }
+   ]
+  },
+  "wildlife": {
+   "label": "Australian wildlife",
+   "path": "/?cat=wildlife",
+   "videos": [
+    {
+     "id": "y699qXKDVwE",
+     "title": "Robert Irwin's Australia Zoo Tour | Irwin Family Adventures",
+     "channel": "Australia Zoo",
+     "duration_s": 435,
+     "watch_url": "https://www.youtube.com/watch?v=y699qXKDVwE",
+     "embed_url": "https://www.youtube-nocookie.com/embed/y699qXKDVwE",
+     "thumb": "https://i.ytimg.com/vi/y699qXKDVwE/hqdefault.jpg"
+    },
+    {
+     "id": "P4EG6O2rq_0",
+     "title": "4 Days Exploring For Sea Creatures In Remote Australia",
+     "channel": "YBS Youngbloods",
+     "duration_s": 973,
+     "watch_url": "https://www.youtube.com/watch?v=P4EG6O2rq_0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/P4EG6O2rq_0",
+     "thumb": "https://i.ytimg.com/vi/P4EG6O2rq_0/hqdefault.jpg"
+    },
+    {
+     "id": "R0dZ724GGh0",
+     "title": "Australia’s Wild Northeast | Queensland Wildlife 4K Documentary",
+     "channel": "Into the Wild Films",
+     "duration_s": 2033,
+     "watch_url": "https://www.youtube.com/watch?v=R0dZ724GGh0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/R0dZ724GGh0",
+     "thumb": "https://i.ytimg.com/vi/R0dZ724GGh0/hqdefault.jpg"
+    },
+    {
+     "id": "dlsm-_NgGWw",
+     "title": "Australia Documentary 4K | Outback Wildlife | Original Nature Documentary | Deserts and Grasslands",
+     "channel": "Into the Wild Films",
+     "duration_s": 1751,
+     "watch_url": "https://www.youtube.com/watch?v=dlsm-_NgGWw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/dlsm-_NgGWw",
+     "thumb": "https://i.ytimg.com/vi/dlsm-_NgGWw/hqdefault.jpg"
+    },
+    {
+     "id": "d8d-wOBqy_0",
+     "title": "The Underwater Wonderland of Australia | Free Documentary Nature",
+     "channel": "Free Documentary - Nature",
+     "duration_s": 2663,
+     "watch_url": "https://www.youtube.com/watch?v=d8d-wOBqy_0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/d8d-wOBqy_0",
+     "thumb": "https://i.ytimg.com/vi/d8d-wOBqy_0/hqdefault.jpg"
+    },
+    {
+     "id": "pkQpYG80WAo",
+     "title": "Animals of Australia 4K - Scenic Wildlife Film With Calming Music",
+     "channel": "Scenic Relaxation",
+     "duration_s": 3661,
+     "watch_url": "https://www.youtube.com/watch?v=pkQpYG80WAo",
+     "embed_url": "https://www.youtube-nocookie.com/embed/pkQpYG80WAo",
+     "thumb": "https://i.ytimg.com/vi/pkQpYG80WAo/hqdefault.jpg"
+    }
+   ]
+  },
+  "outback": {
+   "label": "Outback & road trips",
+   "path": "/?cat=outback",
+   "videos": [
+    {
+     "id": "uBnXztWf0DA",
+     "title": "71 Days Surviving The Australian Outback (No Food, No Water, No Shelter)",
+     "channel": "Back 2 Basics Adventures",
+     "duration_s": 3424,
+     "watch_url": "https://www.youtube.com/watch?v=uBnXztWf0DA",
+     "embed_url": "https://www.youtube-nocookie.com/embed/uBnXztWf0DA",
+     "thumb": "https://i.ytimg.com/vi/uBnXztWf0DA/hqdefault.jpg"
+    },
+    {
+     "id": "pvc0EpW44JU",
+     "title": "South Australia: From Oceans to Outback",
+     "channel": "Wanderlust Travel Magazine",
+     "duration_s": 1428,
+     "watch_url": "https://www.youtube.com/watch?v=pvc0EpW44JU",
+     "embed_url": "https://www.youtube-nocookie.com/embed/pvc0EpW44JU",
+     "thumb": "https://i.ytimg.com/vi/pvc0EpW44JU/hqdefault.jpg"
+    },
+    {
+     "id": "YFBGsEPjOgs",
+     "title": "OUTBACK: The Most Dangerous Desert",
+     "channel": "Infinite Planet TV",
+     "duration_s": 4456,
+     "watch_url": "https://www.youtube.com/watch?v=YFBGsEPjOgs",
+     "embed_url": "https://www.youtube-nocookie.com/embed/YFBGsEPjOgs",
+     "thumb": "https://i.ytimg.com/vi/YFBGsEPjOgs/hqdefault.jpg"
+    },
+    {
+     "id": "n6YaoQJZSnw",
+     "title": "Living in Australian Outback | How People Live Off Grid Hundreds of Miles From the Nearest Town | 4K",
+     "channel": "Secret Wonders",
+     "duration_s": 1715,
+     "watch_url": "https://www.youtube.com/watch?v=n6YaoQJZSnw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/n6YaoQJZSnw",
+     "thumb": "https://i.ytimg.com/vi/n6YaoQJZSnw/hqdefault.jpg"
+    },
+    {
+     "id": "jawsaBjPvog",
+     "title": "Driving Outback Australia 1",
+     "channel": "pthteam",
+     "duration_s": 1381,
+     "watch_url": "https://www.youtube.com/watch?v=jawsaBjPvog",
+     "embed_url": "https://www.youtube-nocookie.com/embed/jawsaBjPvog",
+     "thumb": "https://i.ytimg.com/vi/jawsaBjPvog/hqdefault.jpg"
+    },
+    {
+     "id": "iMKzMc9rjWM",
+     "title": "THE NULLARBOR (Part I)- Australia's Most Underrated Road Trip!",
+     "channel": "The Lifestyle Pioneers - Off Grid Adventures",
+     "duration_s": 1842,
+     "watch_url": "https://www.youtube.com/watch?v=iMKzMc9rjWM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/iMKzMc9rjWM",
+     "thumb": "https://i.ytimg.com/vi/iMKzMc9rjWM/hqdefault.jpg"
+    }
+   ]
+  },
+  "great-barrier-reef": {
+   "label": "Great Barrier Reef",
+   "path": "/?cat=great-barrier-reef",
+   "videos": [
+    {
+     "id": "wbNeIn3vVKM",
+     "title": "Great Barrier Reef | Exploring Oceans",
+     "channel": "National Geographic",
+     "duration_s": 247,
+     "watch_url": "https://www.youtube.com/watch?v=wbNeIn3vVKM",
+     "embed_url": "https://www.youtube-nocookie.com/embed/wbNeIn3vVKM",
+     "thumb": "https://i.ytimg.com/vi/wbNeIn3vVKM/hqdefault.jpg"
+    },
+    {
+     "id": "yBJzyUnzkaE",
+     "title": "Austraila's Great Barrier Reef",
+     "channel": "Amazing Documentaries",
+     "duration_s": 3106,
+     "watch_url": "https://www.youtube.com/watch?v=yBJzyUnzkaE",
+     "embed_url": "https://www.youtube-nocookie.com/embed/yBJzyUnzkaE",
+     "thumb": "https://i.ytimg.com/vi/yBJzyUnzkaE/hqdefault.jpg"
+    },
+    {
+     "id": "DtFxKSH21Qw",
+     "title": "How the Great Barrier Reef Formed | Great Barrier Reef",
+     "channel": "Nat Geo Animals",
+     "duration_s": 199,
+     "watch_url": "https://www.youtube.com/watch?v=DtFxKSH21Qw",
+     "embed_url": "https://www.youtube-nocookie.com/embed/DtFxKSH21Qw",
+     "thumb": "https://i.ytimg.com/vi/DtFxKSH21Qw/hqdefault.jpg"
+    },
+    {
+     "id": "GJ6B8LS92lY",
+     "title": "Great Barrier Reef | Documentary",
+     "channel": "Beautiful World - Documentaries",
+     "duration_s": 3195,
+     "watch_url": "https://www.youtube.com/watch?v=GJ6B8LS92lY",
+     "embed_url": "https://www.youtube-nocookie.com/embed/GJ6B8LS92lY",
+     "thumb": "https://i.ytimg.com/vi/GJ6B8LS92lY/hqdefault.jpg"
+    },
+    {
+     "id": "i8CnA2fKpvI",
+     "title": "The Great Barrier Reef: Our Ocean's Dying Paradise | Great Barrier Reef | Real Wild",
+     "channel": "Real Wild",
+     "duration_s": 3034,
+     "watch_url": "https://www.youtube.com/watch?v=i8CnA2fKpvI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/i8CnA2fKpvI",
+     "thumb": "https://i.ytimg.com/vi/i8CnA2fKpvI/hqdefault.jpg"
+    },
+    {
+     "id": "Y-mLf9jonVQ",
+     "title": "The Great Barrier Reef | Old Australian Documentary | Underwater Coral Sea Life | Down Under",
+     "channel": "Kathleen Patton",
+     "duration_s": 2995,
+     "watch_url": "https://www.youtube.com/watch?v=Y-mLf9jonVQ",
+     "embed_url": "https://www.youtube-nocookie.com/embed/Y-mLf9jonVQ",
+     "thumb": "https://i.ytimg.com/vi/Y-mLf9jonVQ/hqdefault.jpg"
+    }
+   ]
+  },
+  "aboriginal-culture": {
+   "label": "Aboriginal & Torres Strait Islander culture",
+   "path": "/?cat=aboriginal-culture",
+   "videos": [
+    {
+     "id": "mXXlUMz6sME",
+     "title": "Aboriginal Australians. The Men of the Fifth World | Tribes - Planet Doc Full Documentaries",
+     "channel": "Planet Doc Full Documentaries",
+     "duration_s": 462,
+     "watch_url": "https://www.youtube.com/watch?v=mXXlUMz6sME",
+     "embed_url": "https://www.youtube-nocookie.com/embed/mXXlUMz6sME",
+     "thumb": "https://i.ytimg.com/vi/mXXlUMz6sME/hqdefault.jpg"
+    },
+    {
+     "id": "T_4sM72nWNI",
+     "title": "Aboriginal History for Kids - The First Australians",
+     "channel": "Schooling Online Kids",
+     "duration_s": 379,
+     "watch_url": "https://www.youtube.com/watch?v=T_4sM72nWNI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/T_4sM72nWNI",
+     "thumb": "https://i.ytimg.com/vi/T_4sM72nWNI/hqdefault.jpg"
+    },
+    {
+     "id": "5Szjemb24QA",
+     "title": "Capturing Aboriginal Australia and its diversity on camera - BBC News",
+     "channel": "BBC News",
+     "duration_s": 239,
+     "watch_url": "https://www.youtube.com/watch?v=5Szjemb24QA",
+     "embed_url": "https://www.youtube-nocookie.com/embed/5Szjemb24QA",
+     "thumb": "https://i.ytimg.com/vi/5Szjemb24QA/hqdefault.jpg"
+    },
+    {
+     "id": "jaAfZJ5YMEg",
+     "title": "Ancient Footprints Reveal ‘Stunning’ Aboriginal Discovery | BBC Timestamp",
+     "channel": "BBC Timestamp",
+     "duration_s": 271,
+     "watch_url": "https://www.youtube.com/watch?v=jaAfZJ5YMEg",
+     "embed_url": "https://www.youtube-nocookie.com/embed/jaAfZJ5YMEg",
+     "thumb": "https://i.ytimg.com/vi/jaAfZJ5YMEg/hqdefault.jpg"
+    },
+    {
+     "id": "OTYgen-Eot8",
+     "title": "Aboriginal Australian Culture for Kids",
+     "channel": "Gunawirra Ltd",
+     "duration_s": 1177,
+     "watch_url": "https://www.youtube.com/watch?v=OTYgen-Eot8",
+     "embed_url": "https://www.youtube-nocookie.com/embed/OTYgen-Eot8",
+     "thumb": "https://i.ytimg.com/vi/OTYgen-Eot8/hqdefault.jpg"
+    },
+    {
+     "id": "wwBa7Ezvr2E",
+     "title": "Australian Indigenous Aboriginal Art & Culture",
+     "channel": "Best Documentary",
+     "duration_s": 328,
+     "watch_url": "https://www.youtube.com/watch?v=wwBa7Ezvr2E",
+     "embed_url": "https://www.youtube-nocookie.com/embed/wwBa7Ezvr2E",
+     "thumb": "https://i.ytimg.com/vi/wwBa7Ezvr2E/hqdefault.jpg"
+    }
+   ]
+  },
+  "aussie-history": {
+   "label": "Australian history",
+   "path": "/?cat=aussie-history",
+   "videos": [
+    {
+     "id": "QIDDIDS2Tjk",
+     "title": "The Animated History of Australia",
+     "channel": "Suibhne",
+     "duration_s": 445,
+     "watch_url": "https://www.youtube.com/watch?v=QIDDIDS2Tjk",
+     "embed_url": "https://www.youtube-nocookie.com/embed/QIDDIDS2Tjk",
+     "thumb": "https://i.ytimg.com/vi/QIDDIDS2Tjk/hqdefault.jpg"
+    },
+    {
+     "id": "PsERYZFY87A",
+     "title": "Full History of Australia - Documentary",
+     "channel": "Fire of Learning",
+     "duration_s": 2599,
+     "watch_url": "https://www.youtube.com/watch?v=PsERYZFY87A",
+     "embed_url": "https://www.youtube-nocookie.com/embed/PsERYZFY87A",
+     "thumb": "https://i.ytimg.com/vi/PsERYZFY87A/hqdefault.jpg"
+    },
+    {
+     "id": "8p9sdeRxQZo",
+     "title": "The Entire History of Australia",
+     "channel": "This Is History",
+     "duration_s": 1785,
+     "watch_url": "https://www.youtube.com/watch?v=8p9sdeRxQZo",
+     "embed_url": "https://www.youtube-nocookie.com/embed/8p9sdeRxQZo",
+     "thumb": "https://i.ytimg.com/vi/8p9sdeRxQZo/hqdefault.jpg"
+    },
+    {
+     "id": "G8M-T2wtpPI",
+     "title": "The Entire History of Australia in 16 Minutes | Why There’s No Independence Day",
+     "channel": "Historiq ",
+     "duration_s": 955,
+     "watch_url": "https://www.youtube.com/watch?v=G8M-T2wtpPI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/G8M-T2wtpPI",
+     "thumb": "https://i.ytimg.com/vi/G8M-T2wtpPI/hqdefault.jpg"
+    },
+    {
+     "id": "C9NrfCS6CSc",
+     "title": "The Entire History of Australia | Full Documentary (Prison Colony to Paradise)",
+     "channel": "FlashpointOriginal",
+     "duration_s": 1861,
+     "watch_url": "https://www.youtube.com/watch?v=C9NrfCS6CSc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/C9NrfCS6CSc",
+     "thumb": "https://i.ytimg.com/vi/C9NrfCS6CSc/hqdefault.jpg"
+    },
+    {
+     "id": "nGmgUzSF5OI",
+     "title": "Australia’s history told by former Prime Minister Tony Abbott",
+     "channel": "News24",
+     "duration_s": 9774,
+     "watch_url": "https://www.youtube.com/watch?v=nGmgUzSF5OI",
+     "embed_url": "https://www.youtube-nocookie.com/embed/nGmgUzSF5OI",
+     "thumb": "https://i.ytimg.com/vi/nGmgUzSF5OI/hqdefault.jpg"
+    }
+   ]
+  },
+  "national-parks": {
+   "label": "Australian national parks",
+   "path": "/?cat=national-parks",
+   "videos": [
+    {
+     "id": "J3dYjV1wqV0",
+     "title": "Tasmania Documentary 4K | Wildlife | Australia Landscapes and Nature | Original Documentary",
+     "channel": "Into the Wild Films",
+     "duration_s": 1833,
+     "watch_url": "https://www.youtube.com/watch?v=J3dYjV1wqV0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/J3dYjV1wqV0",
+     "thumb": "https://i.ytimg.com/vi/J3dYjV1wqV0/hqdefault.jpg"
+    },
+    {
+     "id": "vFP4CFX8SGc",
+     "title": "Australia Documentary 4K | The Blue Mountains | Nature and landscapes | Hidden Wonders",
+     "channel": "Into the Wild Films",
+     "duration_s": 1848,
+     "watch_url": "https://www.youtube.com/watch?v=vFP4CFX8SGc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/vFP4CFX8SGc",
+     "thumb": "https://i.ytimg.com/vi/vFP4CFX8SGc/hqdefault.jpg"
+    },
+    {
+     "id": "vT6VIw6dMDc",
+     "title": "Kakadu in crisis: Traditional owners threaten to close Australia’s biggest national park",
+     "channel": "ABC News In-depth",
+     "duration_s": 2654,
+     "watch_url": "https://www.youtube.com/watch?v=vT6VIw6dMDc",
+     "embed_url": "https://www.youtube-nocookie.com/embed/vT6VIw6dMDc",
+     "thumb": "https://i.ytimg.com/vi/vT6VIw6dMDc/hqdefault.jpg"
+    }
+   ]
+  },
+  "public-broadcast": {
+   "label": "ABC & SBS Australia documentaries",
+   "path": "/?cat=public-broadcast",
+   "videos": [
+    {
+     "id": "ircmbPxfaK0",
+     "title": "The maverick outback grazier using donkeys to regenerate his land | Australian Story",
+     "channel": "ABC News In-depth",
+     "duration_s": 1723,
+     "watch_url": "https://www.youtube.com/watch?v=ircmbPxfaK0",
+     "embed_url": "https://www.youtube-nocookie.com/embed/ircmbPxfaK0",
+     "thumb": "https://i.ytimg.com/vi/ircmbPxfaK0/hqdefault.jpg"
+    },
+    {
+     "id": "w-v7Luq0UcA",
+     "title": "The day Australia lost its Prime Minister",
+     "channel": "ABC Australia",
+     "duration_s": 1238,
+     "watch_url": "https://www.youtube.com/watch?v=w-v7Luq0UcA",
+     "embed_url": "https://www.youtube-nocookie.com/embed/w-v7Luq0UcA",
+     "thumb": "https://i.ytimg.com/vi/w-v7Luq0UcA/hqdefault.jpg"
+    },
+    {
+     "id": "VuuEMXO0L0Q",
+     "title": "Tracy: A Force of Nature | ABC Australia",
+     "channel": "ABC Australia",
+     "duration_s": 3480,
+     "watch_url": "https://www.youtube.com/watch?v=VuuEMXO0L0Q",
+     "embed_url": "https://www.youtube-nocookie.com/embed/VuuEMXO0L0Q",
+     "thumb": "https://i.ytimg.com/vi/VuuEMXO0L0Q/hqdefault.jpg"
+    },
+    {
+     "id": "W9Ni5yufO0c",
+     "title": "Lake Eyre - Commemorative Edition | ABC Australia",
+     "channel": "ABC Australia",
+     "duration_s": 5413,
+     "watch_url": "https://www.youtube.com/watch?v=W9Ni5yufO0c",
+     "embed_url": "https://www.youtube-nocookie.com/embed/W9Ni5yufO0c",
+     "thumb": "https://i.ytimg.com/vi/W9Ni5yufO0c/hqdefault.jpg"
+    }
+   ]
+  }
+ }
+}
