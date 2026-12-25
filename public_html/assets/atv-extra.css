@@ -109,9 +109,12 @@
 .atvv-play:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .atvv-body{padding:10px 12px 12px}
 .atvv-body h3{font-size:.98rem;line-height:1.35;margin:0 0 4px;overflow-wrap:anywhere}
+.atvv-body h3 a{color:inherit;text-decoration:none}
+.atvv-body h3 a:hover{text-decoration:underline}
 .atvv-meta{color:#7a6a5a;font-size:.82rem;margin:0 0 8px}
 .atvv-watch{color:var(--od);font-weight:700;font-size:.85rem;text-decoration:none}
 .atvv-watch:hover{text-decoration:underline}
+.atvv-player{border-radius:14px;margin:14px 0 6px}
 .atvv-none{color:#6b5a4c;font-size:.9rem}
 .atvv-chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
 .atvv-chips::-webkit-scrollbar{display:none}

@@ -19,24 +19,33 @@ var cfg=CONFIG[here()];
 if(!cfg)return;
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function dur(s){s=Math.max(0,Math.round(+s||0));var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")}
+function slugify(s){
+ s=String(s||"");
+ try{s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"")}catch(e){}
+ s=s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+ if(s.length>60){s=s.slice(0,60);if(s.indexOf("-")>=0)s=s.slice(0,s.lastIndexOf("-"));s=s.replace(/^-+|-+$/g,"")}
+ return s;
+}
+function vpage(v){return "/videos/watch/"+(v.slug||(slugify(v.title)+"-"+v.id))+"/"}
 function label(slug,sec){return(sec&&sec.label)||slug}
 function populated(sec){return!!(sec&&sec.videos&&sec.videos.length>=2)}
 function hubLink(slug,sec,inner){return populated(sec)?'<a href="/videos/'+esc(slug)+'/">'+inner+'</a>':inner}
 function card(v){
+ var u=vpage(v);
  return '<article class="atvv-card" data-title="'+esc(String(v.title||"").toLowerCase())+'">'+
   '<div class="atvv-media" data-id="'+esc(v.id)+'" data-title="'+esc(v.title)+'">'+
    '<img src="'+esc(v.thumb)+'" alt="'+esc(v.title)+'" loading="lazy" decoding="async" width="480" height="360">'+
    '<button type="button" class="atvv-play" aria-label="Play video: '+esc(v.title)+'">▶</button>'+
   '</div>'+
-  '<div class="atvv-body"><h3>'+esc(v.title)+'</h3><p class="atvv-meta">'+esc(v.channel)+' · '+dur(v.duration_s)+'</p>'+
-  '<a class="atvv-watch" href="'+esc(v.watch_url)+'" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div></article>';
+  '<div class="atvv-body"><h3><a href="'+esc(u)+'">'+esc(v.title)+'</a></h3><p class="atvv-meta">Credit: '+esc(v.channel)+' · '+dur(v.duration_s)+'</p>'+
+  '<a class="atvv-watch" href="'+esc(u)+'">Video page</a></div></article>';
 }
 function play(m){
  var id=m.getAttribute("data-id");if(!id)return;
  var f=D.createElement("iframe");
- f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&rel=0";
+ f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&playsinline=1&rel=0&modestbranding=1";
  f.title=m.getAttribute("data-title")||"Video";
- f.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+ f.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");
  f.setAttribute("allowfullscreen","");
  f.setAttribute("loading","lazy");
  m.textContent="";m.appendChild(f);

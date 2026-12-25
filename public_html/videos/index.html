@@ -55,9 +55,9 @@ var d=document;
  var b=el.querySelector('.atvv-play');if(!b)return;
  b.addEventListener('click',function(){
   var f=d.createElement('iframe');
-  f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(el.getAttribute('data-id'))+'?autoplay=1&rel=0';
+  f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(el.getAttribute('data-id'))+'?autoplay=1&playsinline=1&rel=0&modestbranding=1';
   f.title=el.getAttribute('data-title')||'Video';
-  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
   f.setAttribute('allowfullscreen','');
   el.textContent='';el.appendChild(f);
  });
